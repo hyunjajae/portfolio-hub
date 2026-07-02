@@ -1,0 +1,47 @@
+/* ============================================================
+   Hub Design System — Color tokens
+   Editorial developer-platform palette: pure white canvas,
+   near-black ink, single pure-black CTA voltage, blue reserved
+   for inline links only, sky-blue wash for the hero only.
+   ============================================================ */
+:root {
+  /* --- Brand & Accent --- */
+  --color-primary: #000000;              /* primary CTA fill — used scarcely */
+  --color-primary-active: #1a1a1a;       /* CTA press state */
+  --color-text-link: #0d74ce;            /* inline body links only — never a CTA */
+  --color-text-link-secondary: #476cff;  /* legal-copy footer links */
+  --color-accent-link-bright: #47c2ff;   /* docs-widget links, very sparing */
+
+  /* --- Surface --- */
+  --color-canvas: #ffffff;               /* pure white page floor */
+  --color-canvas-soft: #fafafa;          /* subtle alternating band */
+  --color-surface-card: #ffffff;         /* pure white card */
+  --color-surface-strong: #f0f0f3;       /* badges, tiles, secondary buttons */
+  --color-surface-dark: #171717;         /* dark cards, code, IDE, featured pricing */
+  --color-surface-dark-elevated: #1a1a1a;/* one step lighter inside dark cards */
+
+  /* --- Atmospheric backdrop (hero only) --- */
+  --color-gradient-sky-light: #cfe7ff;
+  --color-gradient-sky-mid: #a8c8e8;
+
+  /* --- Hairlines --- */
+  --color-hairline: #f0f0f3;             /* default 1px divider */
+  --color-hairline-soft: #f5f5f7;        /* lighter divider */
+  --color-hairline-strong: #dcdee0;      /* stronger panel outline */
+
+  /* --- Text --- */
+  --color-ink: #171717;                  /* display, body emphasis */
+  --color-body: #60646c;                 /* default running text — cool gray */
+  --color-body-strong: #171717;          /* same as ink */
+  --color-muted: #999999;                /* sub-titles */
+  --color-muted-soft: #cccccc;           /* disabled text */
+  --color-on-primary: #ffffff;           /* white text on black CTA */
+  --color-on-dark: #ffffff;              /* white text on dark cards */
+  --color-on-dark-soft: #b0b4ba;         /* muted off-white on dark */
+
+  /* --- Semantic --- */
+  --color-accent-warning: #ab6400;       /* warning text in docs callouts */
+  --color-accent-preview: #8145b5;       /* "Preview" tag color (app category) */
+  --color-semantic-success: #16a34a;     /* confirmation */
+  --color-semantic-error: #eb8e90;       /* validation errors */
+}

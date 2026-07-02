@@ -1,0 +1,22 @@
+/* ============================================================
+   Hub Design System — Radius & elevation tokens
+   Compact developer-ergonomic radii: 8px CTAs, 12px cards.
+   Pill geometry reserved for badges only. Single soft-drop tier.
+   ============================================================ */
+:root {
+  --radius-none: 0px;
+  --radius-xs: 4px;    /* inline tags */
+  --radius-sm: 6px;    /* compact rows */
+  --radius-md: 8px;    /* CTA buttons, inputs, ecosystem tiles */
+  --radius-lg: 12px;   /* feature cards, code blocks, pricing tiers */
+  --radius-xl: 16px;   /* device mockup cards */
+  --radius-xxl: 24px;  /* larger atmospheric cards (rare) */
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+
+  /* Elevation — a single soft-drop tier */
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.04);
+
+  /* Atmospheric hero wash (hero only, never elsewhere) */
+  --gradient-hero-sky: radial-gradient(120% 90% at 50% 0%, #cfe7ff 0%, #a8c8e8 30%, #ffffff 70%);
+}

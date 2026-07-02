@@ -1,0 +1,18 @@
+/* ============================================================
+   Hub Design System — Spacing & layout tokens
+   Base unit 4px. Section rhythm 96px. Content caps at 1200px.
+   ============================================================ */
+:root {
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-base: 16px;
+  --space-md: 20px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --space-section: 96px;
+
+  --container-max: 1200px;
+  --container-editorial: 960px;
+}
